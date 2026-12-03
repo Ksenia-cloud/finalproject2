@@ -1,0 +1,24 @@
+header.card-header {
+  background-size: cover;
+  background-position: center;
+  background-color: #3a2e1e;
+  min-height: 110px;
+}
+header .card-title, header .card-title a {
+  color: #f2b632;
+  text-decoration: none;
+}
+.people {
+  align-self: center;
+  height: 300px;
+  width: fit-content;
+  object-fit: cover;
+  background-color: #c9cdb5;
+}
+.shop-img {
+  height: 200px;
+  object-fit: cover;
+  background-color: #c9cdb5;
+}
+.nav-link.active { font-weight: bold; }
+html { scroll-behavior: smooth; }
