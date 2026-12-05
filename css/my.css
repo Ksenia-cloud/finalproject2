@@ -5,8 +5,9 @@ header.card-header {
   min-height: 110px;
 }
 header .card-title, header .card-title a {
-  color: #f2b632;
-  text-decoration: none;
+ color: #ffffff;
+ text-shadow: 0 0 6px #000, 0 0 12px #000;
+ text-decoration: none;
 }
 .people {
   align-self: center;
